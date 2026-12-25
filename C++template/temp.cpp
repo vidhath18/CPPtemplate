@@ -1,4 +1,4 @@
-// Vidhath the great
+
 #include <bits/stdc++.h>
 using namespace std;
 
